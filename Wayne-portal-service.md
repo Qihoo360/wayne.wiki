@@ -14,4 +14,4 @@ Service是一组Pod对象的抽象，通过label标签可以关联到相应的�
 
 > 注意：上线了一个 service 后，如果需要修改 service 类型，需要把当前 service 下线新的模板才能生效！
 
-![示例](https://github.com/Qihoo360/wayne.wiki/image/portal-service.png?classes=border,shadow)
+![示例](image/portal-service.png?classes=border,shadow)

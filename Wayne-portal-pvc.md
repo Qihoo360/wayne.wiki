@@ -7,7 +7,7 @@ PersistentVolumeClaim（PVC）是 kubernetes 对持久化存储资源的抽象�
 - **Pending** PVC 未绑定，需要平台管理员分配 PV 与持久化存储数据卷
 - **Bound** PVC 已绑定，可以在容器中使用
 
-![创建 PVC 模板](https://github.com/Qihoo360/wayne.wiki/image/portal-pvc.png?classes=border,shadow)
+![创建 PVC 模板](image/portal-pvc.png?classes=border,shadow)
 
 ## 创建 PVC
 
@@ -15,7 +15,7 @@ PersistentVolumeClaim（PVC）是 kubernetes 对持久化存储资源的抽象�
 
 &emsp;&emsp; 点击 “创建 PVC” 可以新建 PVC；创建 PVC 后，需要创建 PVC 模板具体描述对持久化存储的需求。有 PVC 模板配置示例如下图所示：
 
-![创建 PVC 模板](https://github.com/Qihoo360/wayne.wiki/image/portal-pvc-tpl.png?classes=border,shadow)
+![创建 PVC 模板](image/portal-pvc-tpl.png?classes=border,shadow)
 
 ## 使用 PVC
 

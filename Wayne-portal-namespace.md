@@ -4,13 +4,13 @@
 
 用户登录后会默认显示当前用户所拥有的部门权限。点击下拉菜单即可切换部门。
 
-![](https://github.com/Qihoo360/wayne.wiki/image/portal-namespace.gif?classes=border,shadow)
+![](image/portal-namespace.gif?classes=border,shadow)
 
 ## 成员管理
 
 管理员点击成员管理，将用户添加到相应的部门下并赋予相关权限，用户即可看到相关的部门信息。
 
-![](https://github.com/Qihoo360/wayne.wiki/image/namespace-permission.gif?classes=border,shadow)
+![](image/namespace-permission.gif?classes=border,shadow)
 
 如果想删除改部门下的用户，点击成员管理，删除相应的用户即可。
 

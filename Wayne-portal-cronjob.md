@@ -9,4 +9,4 @@ CronJob（计划任务）对应于 kubernetes 的 cronjob 的概念，它根据�
 
 [部署管理](Wayne-portal-deployment)
 
-![cronjob 示例](https://github.com/Qihoo360/wayne.wiki/image/portal-cronjob.png)
+![cronjob 示例](image/portal-cronjob.png)

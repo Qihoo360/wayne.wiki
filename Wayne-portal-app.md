@@ -4,6 +4,6 @@
 
 部门成员并不自动具备操作部门下项目的权限，需要管理员项目下的成员管理中赋予相关权限方能操作项目下的相关资源。
 
-![项目示例](https://github.com/Qihoo360/wayne.wiki/image/portal-app.png)
+![项目示例](image/portal-app.png)
 
 添加完相关权限即可管理和查看项目相关的资源。

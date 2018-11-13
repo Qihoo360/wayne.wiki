@@ -18,6 +18,6 @@ WebhookClientTimeout = 10
 WebhookClientWindowSize = 16
 ```
 
-![创建 webhook](https://github.com/Qihoo360/wayne.wiki/image/create-webhook.png?classes=border,shadow)
+![创建 webhook](image/create-webhook.png?classes=border,shadow)
 
 您可以使用 /wayne/dev/echo.py 创建一个测试的 webhook 回调地址，来理解 webhook 的行为和数据。

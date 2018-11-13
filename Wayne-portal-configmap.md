@@ -7,7 +7,7 @@ ConfigMap允许您将配置与应用程序分离，以使应用程序可移植�
 
 ### 例如有以下ConfigMap
 
-![configmap示例](https://github.com/Qihoo360/wayne.wiki/image/portal-configmap-tpl.png)
+![configmap示例](image/portal-configmap-tpl.png)
 
 高级模式详情如下：
 

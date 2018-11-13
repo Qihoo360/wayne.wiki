@@ -6,11 +6,11 @@
 
 OpenAPI 使用的 APIKey 需要具备对应的权限，目前支持如下图所示的权限，分别用于对应的 action。 
 
-![权限列表](https://github.com/Qihoo360/wayne.wiki/image/openapi-permission.png?classes=border,shadow)
+![权限列表](image/openapi-permission.png?classes=border,shadow)
 
 APIKey 的类型分为全局、部门和项目，使用范围依次收缩。创建 APIKey 的时候需要把APIKey 绑定到具有所需权限的角色之上。
 
-![创建APIKey](https://github.com/Qihoo360/wayne.wiki/image/create-apikey.png?classes=border,shadow)
+![创建APIKey](image/create-apikey.png?classes=border,shadow)
 
 ## 使用
 

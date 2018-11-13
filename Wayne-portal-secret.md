@@ -4,7 +4,7 @@
 
 ### 例如有以下Secret
 
-![](https://github.com/Qihoo360/wayne.wiki/image/portal-secret-tpl.png?classes=border,shadow)
+![](image/portal-secret-tpl.png?classes=border,shadow)
 
 高级模式详情如下：
 
@@ -29,7 +29,7 @@ data:
 
 ####  1.通过环境变量使用
 
-![](https://github.com/Qihoo360/wayne.wiki/image/portal-deployment-secret.png?classes=border,shadow)
+![](image/portal-deployment-secret.png?classes=border,shadow)
 
 高级模式使用示例：
 

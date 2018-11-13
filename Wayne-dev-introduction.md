@@ -2,13 +2,13 @@
 
 Wayne是一个通用的、基于Web的 [Kubernetes](https://kubernetes.io) 多集群管理平台。允许用户同时运行和管理多个Kubernetes集群的应用，同时支持json和yaml两种模式编辑模版。并且具有完整的权限管理系统，适应多租户场景。
 
-![](https://github.com/Qihoo360/wayne.wiki/image/dashboard-ui.png?classes=border,shadow)
+![](image/dashboard-ui.png?classes=border,shadow)
 
 ## 架构图
 
 整体采用前后端分离的方案，其中前端采用Angular框架进行数据交互和展示，使用Ace编辑器进行Kubernetes资源模版编辑。后端采用Beego框架做数据接口处理，使用Client-go与Kubernetes进行交互，数据使用MySQL存储。
 
-![](https://github.com/Qihoo360/wayne.wiki/image/architecture.png?classes=border,shadow)
+![](image/architecture.png?classes=border,shadow)
 
 ## Features
 
