@@ -73,27 +73,27 @@ $ ldap_connection_timeout = 30
 
 **日志相关**
 
-- LogLevel：日志级别，示例: 4
+- LogLevel: 日志级别，示例: 4
 - SentryEnable: 是否启用Sentry，如果启用Sentry，请设置此值为true
-- SentryDSN : SentryDSN
-- SentryLogLevel : 发送Sentry的日志级别
+- SentryDSN: SentryDSN
+- SentryLogLevel: 发送Sentry的日志级别
 
 **Robin相关**
 
 > Robin为手动管理PV和存储卷的组件，如果没有此组件，EnableRobin设置为false即可(目前暂无 Robin 社区版，可以关闭。)
 
-- EnableRobin：是否启用Robin相关功能
+- EnableRobin: 是否启用Robin相关功能
 
 **开放平台相关**
 
-- EnableApiKeys ：是否启用开放平台相关功能
+- EnableApiKeys: 是否启用开放平台相关功能
 
 **Bus相关**
 
 > Bus 组件负责处理 wayne 全部的 发布-订阅 模型的任务，例如账单、审计日志、webhook 等。
 
-- BusEnable ：是否启用Bus。
-- BusRabbitMQURL：RabbitMQURL地址，示例：amqp://guest:guest@rabbitmq:5672
+- BusEnable: 是否启用Bus。
+- BusRabbitMQURL: RabbitMQURL地址，示例: amqp://guest:guest@rabbitmq:5672
 
 **Webhook相关**
 
@@ -106,8 +106,16 @@ $ ldap_connection_timeout = 30
 > 采用Canary/Production上线模式
   如果项目metaData 配置了{"mode":"beta"}，则点击项目详情跳转到beta域名
 
-- BetaUrl ：https://beta.wayne.cloud
-- AppUrl ：https://www.wayne.cloud
+- BetaUrl: https://beta.wayne.cloud
+- AppUrl: https://www.wayne.cloud
+
+**plugins相关配置**
+
+> 服务端一些 API 通过插件的形式安装，在业务中如果启用插件，需要通过 Plugins 字段指定，默认启用 service 组件（多个插件之间使用";"分割）:
+
+```toml
+$ Plugins = service
+```
 
 
 ## 数据库热配置
@@ -116,8 +124,8 @@ $ ldap_connection_timeout = 30
 
 - system.title: 系统Nav显示的title
 
-- system.image-prefix : Deployment,StatefulSet等允许的镜像前缀，适用于适用私有仓库并且仅允许从特定私有仓库拉取镜像的场景。使用正则，例如：^gcr.io/.* 表示仅允许拉取gcr.io/开头的镜像
+- system.image-prefix: Deployment,StatefulSet等允许的镜像前缀，适用于适用私有仓库并且仅允许从特定私有仓库拉取镜像的场景。使用正则，例如：^gcr.io/.* 表示仅允许拉取gcr.io/开头的镜像
 
-- system.monitor-uri：系统监控地址，用于从平台直接跳转Grafana监控平台，不如为空则不显示跳转监控按钮。URL中的 {{app.name}} 将会自动替换为当前App名称。例如：此项配置为 https://github.com/{{app.name}} ，点击项目名称为wayne的查看监控按钮会自动跳转到 https://github.com/wayne
+- system.monitor-uri: 系统监控地址，用于从平台直接跳转Grafana监控平台，不如为空则不显示跳转监控按钮。URL中的 {{app.name}} 将会自动替换为当前App名称。例如：此项配置为 https://github.com/{{app.name}} ，点击项目名称为wayne的查看监控按钮会自动跳转到 https://github.com/wayne
 
-- system.api-name-generate-rule：资源名称生成规则，默认所有的资源名称都会自动拼接App名称，例如App名称为wayne，创建部署时部署名称会自动拼接wayne-前缀。可选值：join，none .join 表示自动拼接，none表示保持原来的值。
+- system.api-name-generate-rule: 资源名称生成规则，默认所有的资源名称都会自动拼接App名称，例如App名称为wayne，创建部署时部署名称会自动拼接wayne-前缀。可选值：join，none .join 表示自动拼接，none表示保持原来的值。
