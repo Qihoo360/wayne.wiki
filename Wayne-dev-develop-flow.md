@@ -72,7 +72,7 @@ $ touch src/backend/conf/dev.conf
 $ make syncdb
 ```
 
-- 启动前端服务
+- 启动后端服务
 ```bash
 $ make run-backend
 ```
@@ -82,7 +82,7 @@ $ make run-backend
 - 安装前端依赖
 
 ```bash
-$ cd src/frontend && npm config set registry https://registry.npm.taobao.org && npm install
+$ cd src/frontend && npm install
 ```
 
 - 启动前端服务
@@ -111,7 +111,7 @@ $ make
 
 ## Kubernetes 集群中部署
 
-在 hack/kubernetes 目录中配置好 configmap.yaml，configmap.yaml 为 Wayne 的配置。
+在 hack/kubernetes 目录中配置好 configmap.yaml，deployment.yaml,service.yaml 为 Wayne 的配置。
 
 ```bash
 $ kubectl apply -f hack/kubernetes
