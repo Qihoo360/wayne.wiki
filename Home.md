@@ -29,7 +29,7 @@ Wayne 是一个开源的、通用的、基于 Web 的 [Kubernetes](https://kuber
 - Web UI: 提供完整的业务开发和平台运维功能体验。
 - Worker: 扩展一系列基于消息队列的功能，例如 audit 和 webhook 等审计组件。
 
-> 各组件部署方式请参照 [开发流程](Wayne-dev-develop-flow)
+> 各组件部署方式请参照 [部署流程](Wayne-dev-deploy)
 
 ## 文档
 
