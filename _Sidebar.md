@@ -1,5 +1,5 @@
 - 概述
-    - [Wayne 简介](Wayne-dev-introduction)
+    - [Wayne 简介](Home)
     - [Wayne 名词解释](Wayne-dev-concept)
     - [Wayne 配置文件](Wayne-dev-configuration)
     - [Wayne 开发流程](Wayne-dev-develop-flow)
