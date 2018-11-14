@@ -109,14 +109,6 @@ $ ldap_connection_timeout = 30
 - BetaUrl: https://beta.wayne.cloud
 - AppUrl: https://www.wayne.cloud
 
-**plugins相关配置**
-
-> 服务端一些 API 通过插件的形式安装，在业务中如果启用插件，需要通过 Plugins 字段指定，默认启用 service 组件（多个插件之间使用";"分割）:
-
-```bash
-$ Plugins = service
-```
-
 
 ## 数据库热配置
 
