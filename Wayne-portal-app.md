@@ -1,4 +1,4 @@
-本文档主要讲解如何管理项目相关资源
+本文档主要讲解如何管理项目相关资源，Wayne 中各个概念和 kubernetes 中概念的对照请参照 [Wayne 名词解释](Wayne-dev-concept)
 
 ## 权限
 
