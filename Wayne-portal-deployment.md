@@ -1,3 +1,5 @@
+# Deployment（用户端） 
+
 ## 定义：
 
 Deployment（部署）对应 kubernetes 的 Deployment 的概念，是一组服务实例（Pod）的组合。用户在Deployment对象中描述了所需的状态，Deployment控制器以一定的策略将实际状态更改为所需状态。

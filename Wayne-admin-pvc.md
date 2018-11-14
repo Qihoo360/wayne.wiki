@@ -1,3 +1,5 @@
+# PVC（管理端）
+
 ## 简介
 
 拥有PVC_CREATE权限的用户可以在前台自助创建PersistentVolumeClaim，管理员用户也可以在后台创建和编辑PersistentVolumeClaim。

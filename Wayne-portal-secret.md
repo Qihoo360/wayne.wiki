@@ -1,4 +1,6 @@
-## 概述
+# Secret（用户端）
+
+## 简介
 
 当需要存储一些非敏感配置数据时可以使用ConfigMap，当你想要存储一些敏感数据时使用Secret，例如（passwords, OAuth tokens, ssh keys, credentials等）
 

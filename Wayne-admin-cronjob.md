@@ -1,10 +1,12 @@
+# Cronjob（管理端）
+
 ## 简介
 
-CronJob配置主要说明如何在Wayne平台上创建和管理CronJob
+CronJob 配置主要说明如何在 Wayne 平台上创建和管理 CronJob。
 
 ## 创建
 
-拥有CRONJOB_CREATE权限的用户可以在前台自助创建CronJob，管理员用户也可以在后台创建和编辑CronJob。
+拥有 CRONJOB_CREATE 权限的用户可以在前台自助创建 CronJob，管理员用户也可以在后台创建和编辑 CronJob。
 
 元数据说明：
 

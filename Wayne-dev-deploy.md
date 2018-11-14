@@ -22,7 +22,8 @@ $ http://yourip:NodePort
 $ go get github.com/Qihoo360/wayne
 ```
 
-**启动后端服务: **
+**启动后端服务：**
+
 - 创建存储表
 
 ```bash

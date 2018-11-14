@@ -1,10 +1,12 @@
+# DaemonSet（管理端）
+
 ## 简介
 
 DaemonSet配置主要说明如何在Wayne平台上创建和管理DaemonSet
 
 ## 创建
 
-拥有DAEMONSET_CREATE权限的用户可以在前台自助创建DaemonSet，管理员用户也可以在后台创建和编辑DaemonSet。
+拥有 DAEMONSET_CREATE 权限的用户可以在前台自助创建 DaemonSet，管理员用户也可以在后台创建和编辑 DaemonSet。
 
 元数据说明：
 

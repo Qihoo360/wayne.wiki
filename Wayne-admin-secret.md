@@ -1,3 +1,5 @@
+# Secret（管理端）
+
 ## 简介
 
 Secret配置主要说明如何在Wayne平台上创建和管理Secret

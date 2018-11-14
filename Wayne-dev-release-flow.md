@@ -1,3 +1,5 @@
+# 发版流程
+
 ## 环境准备
 
 推荐在 Linux（CentOS 7.0）环境进行发版操作，同时支持 macOS 下发版，需要注意的是，在 macOS 下 sed 命令的表现和 linux 下存在差异，需要安装 gnu-sed：

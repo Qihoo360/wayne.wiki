@@ -1,3 +1,5 @@
+# 权限（管理端）
+
 ## 简介
 
 Wayne使用RBAC（role-based access control）模式进行权限验证。

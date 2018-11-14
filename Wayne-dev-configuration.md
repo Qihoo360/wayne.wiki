@@ -1,3 +1,5 @@
+# 配置文件
+
 ## 简介
 
 Wayne 的默认配置是 [app.conf](https://github.com/QIhoo360/wayne/src/backend/conf/app.conf)。实践中用户可以通过在 app.conf 中追加如下字段来包含自定义配置：

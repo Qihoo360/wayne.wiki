@@ -1,4 +1,4 @@
-# StatefulSet配置
+# StatefulSet（管理端）
 
 ## 简介
 
