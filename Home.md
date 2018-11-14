@@ -1,4 +1,4 @@
-- 概况
+- 概述
     - [Wayne 简介](Wayne-dev-introduction)
     - [Wayne 名词解释](Wayne-dev-concept)
     - [Wayne 配置文件](Wayne-dev-configuration)
