@@ -20,7 +20,7 @@ Deployment（部署）对应 kubernetes 的 Deployment 的概念，是一组服�
 
 点击机房标签可以查看当前部署的Pod列表，可以对Pod进行一些操作，例如删除Pod，查看日志，进入容器等。
 
-![Pod操作](image/portal-pod.gif.gif?classes=border,shadow)
+![Pod操作](image/portal-pod.gif?classes=border,shadow)
 
 ## 模版编辑
 
