@@ -14,15 +14,15 @@
 ### 开发环境准备（可选）
 服务依赖 MySQL/RabbitMQ，若没有可用实例，可通过 Docker 启动本地环境：
 在根目录下创建 .env 文件,配置如下内容
-``` bash
-DEV_DB_PORT=3306
-DEV_MQ_PORT=5672
+```bash
+$ DEV_DB_PORT=3306
+$ DEV_MQ_PORT=5672
 ```
 使用以下命令启动：
 
 ```bash
-docker-compose up -d mysql
-docker-compose up -d rabbitmq
+$ docker-compose up -d mysql
+$ docker-compose up -d rabbitmq
 ```
 
 ### 数据库升级迁移（仅升级系统版本时执行）
@@ -35,7 +35,7 @@ go文件到src/backend/database/migrations目录，如果跨越多个版本，�
 #### 执行迁移脚本
 
 ```bash
-cd src/backend && bee migrate -driver=mysql -conn="root:root@tcp(127.0.0.1:3306)/wayne"
+$ cd src/backend && bee migrate -driver=mysql -conn="root:root@tcp(127.0.0.1:3306)/wayne"
 ```
 
 > 数据库迁移使用 bee 提供的数据库迁移命令,注意替换数据库地址和验证信息。更多迁移命令参考 [bee migrate](https://beego.me/docs/install/bee.md)
@@ -71,7 +71,7 @@ $ make syncdb
 
 - 启动前端服务
 ```bash
-make run-backend
+$ make run-backend
 ```
 
 **启动前端服务：**
@@ -96,35 +96,35 @@ $ make run-frontend
 
 **构建server和ui编译镜像**
 
-``` bash
+```bash
 $ make build-server-image
 $ make build-ui-image
 ```
 
 **构建发布镜像**
-``` bash
- make 
+```bash
+$ make 
 ```
 
-## Kubernetes集群中启动
+## Kubernetes 集群中部署
 
 在 hack/kubernetes 目录中配置好 configmap.yaml，configmap.yaml 为 Wayne 的配置。
 
 ```bash
-kubectl apply -f hack/kubernetes
+$ kubectl apply -f hack/kubernetes
 ```
 
 现在可以通过下面地址访问
 
 ```bash
-http://yourip:NodePort
+$ http://yourip:NodePort
 ```
 
 > 由于前后端使用JWT Token通信，生产环境一定要重新生成 RSA 文件，确保安全。生成 rsa 加密对命令如下：
 ```bash
-ssh-keygen -t rsa -b 2048 -f jwtRS256.key
-# Don't add passphrase
-openssl rsa -in jwtRS256.key -pubout -outform PEM -out jwtRS256.key.pub
+$ ssh-keygen -t rsa -b 2048 -f jwtRS256.key
+$ # Don't add passphrase
+$ openssl rsa -in jwtRS256.key -pubout -outform PEM -out jwtRS256.key.pub
 ```
 
 > Wayne 的官方镜像将同步到如下仓库:  [360 搜索私有云团队](https://hub.docker.com/u/360cloud/)

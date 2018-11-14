@@ -2,7 +2,7 @@
 
 Wayne 的默认配置是 [app.conf](https://github.com/QIhoo360/wayne/src/backend/conf/app.conf)。实践中用户可以通过在 app.conf 中追加如下字段来包含自定义配置：
 
-```toml
+```bash
 $ include "dev.conf"
 ```
 
@@ -113,7 +113,7 @@ $ ldap_connection_timeout = 30
 
 > 服务端一些 API 通过插件的形式安装，在业务中如果启用插件，需要通过 Plugins 字段指定，默认启用 service 组件（多个插件之间使用";"分割）:
 
-```toml
+```bash
 $ Plugins = service
 ```
 
