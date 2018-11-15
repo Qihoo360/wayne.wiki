@@ -85,5 +85,5 @@ $ docker run --rm -v dev.conf:/opt/wayne/conf/dev.conf -p 8080:8080 360cloud/way
 
 通过上述命令，您可以从通过 http://127.0.0.1:8080 访问本地 Wayne。
 
-> 注意：请注意挂载本地 dev.conf,关于配置文件的编写方式，请参照 [配置文件](Wayne-dev-configuration)
+> 注意：请挂载本地 dev.conf，或者直接挂载自定义的 app.conf，关于配置文件的编写方式，请参照 [配置文件](https://github.com/Qihoo360/wayne/wiki/Wayne-dev-configuration)
 
