@@ -2,7 +2,7 @@
 
 ## 定义：
 
-Deployment（部署）对应 kubernetes 的 Deployment 的概念，是一组服务实例（Pod）的组合。用户在Deployment对象中描述了所需的状态，Deployment控制器以一定的策略将实际状态更改为所需状态。
+Deployment（部署）对应 kubernetes 的 Deployment 的概念，是一组服务实例（Pod）的组合。用户在 Deployment 对象中描述了所需的状态，Deployment 控制器以一定的策略将实际状态更改为所需状态。
 
 ## 状态说明
 
@@ -18,11 +18,11 @@ Deployment（部署）对应 kubernetes 的 Deployment 的概念，是一组服�
 
 ![](image/portal-deployment-error.png?classes=border,shadow)
 
-## Pod列表
+## Pod 列表
 
-点击机房标签可以查看当前部署的Pod列表，可以对Pod进行一些操作，例如删除Pod，查看日志，进入容器等。
+点击机房标签可以查看当前部署的 Pod 列表，可以对 Pod 进行一些操作，例如删除 Pod，查看日志，进入容器等。
 
-![Pod操作](image/portal-pod.gif?classes=border,shadow)
+![Pod 操作](image/portal-pod.gif?classes=border,shadow)
 
 ## 模版编辑
 
@@ -30,7 +30,7 @@ Deployment（部署）对应 kubernetes 的 Deployment 的概念，是一组服�
 
 ![](image/portal-deployment-tpl.png?classes=border,shadow)
 
-如果需要自定义一些高级配置，可以点击高级配置按钮,通过编辑Json或者Yaml自定义模版。
+如果需要自定义一些高级配置，可以点击高级配置按钮 , 通过编辑 Json 或者 Yaml 自定义模版。
 
 ![](image/portal-deployment-tpl-advance.png?classes=border,shadow)
 

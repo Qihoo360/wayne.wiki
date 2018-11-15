@@ -3,7 +3,7 @@
 ## 最佳实践
 > 生产环境中推荐使用 kubernetes 部署
 
-在 hack/kubernetes 目录中配置好 configmap.yaml，deployment.yaml,service.yaml 为 Wayne 的配置,执行下面命令即可：
+在 hack/kubernetes 目录中配置好 configmap.yaml，deployment.yaml,service.yaml 为 Wayne 的配置 , 执行下面命令即可：
 
 ```bash
 $ kubectl apply -f hack/kubernetes
@@ -49,13 +49,13 @@ $ cd src/frontend  && npm install
 $ make run-frontend
 ```
 
-现在你可以通过 http://localhost:4200 访问 Wayne 服务了!
+现在你可以通过 http://localhost:4200 访问 Wayne 服务了 !
 
 > 警告： 这种启动方式在性能上存在很大问题，仅限于开发测试阶段使用，请不要在生产环境使用！
 
-> 默认管理员账号admin:admin, 正式环境一定注意修改admin密码，详细配置参考配置文档 [集群配置](Wayne-admin-cluster)
+> 默认管理员账号 admin:admin, 正式环境一定注意修改 admin 密码，详细配置参考配置文档 [集群配置](Wayne-admin-cluster)
 
-**启动worker组件：**
+** 启动 worker 组件：**
 
 > Makefile 中默认启动的 worker 组件是 AuditWorker，官方目前提供了另一个 worker 组件是 Webhook，如需启动，只需把该变量换成 WebhookWorker 即可。
 
@@ -63,8 +63,8 @@ $ make run-frontend
 $ make run-worker
 ```
 
-**生成开放API文档：**
-> Wayne 提供一组开放 API 方便 开发/运维/测试 人员执行一些查询操作和 CI/CD,接口文档采用 swagger 的格式，可以通过如下命令生成：
+**生成开放 API 文档：**
+> Wayne 提供一组开放 API 方便 开发 / 运维 / 测试 人员执行一些查询操作和 CI/CD, 接口文档采用 swagger 的格式，可以通过如下命令生成：
 
 ```bash
 $ make swagger-openapi

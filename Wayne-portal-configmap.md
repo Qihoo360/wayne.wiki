@@ -2,14 +2,14 @@
 
 ## 定义
 
-ConfigMap允许您将配置与应用程序分离，以使应用程序可移植。创建好ConfigMap后可以通过挂载文件或者环境变量的形式来使用。
+ConfigMap 允许您将配置与应用程序分离，以使应用程序可移植。创建好 ConfigMap 后可以通过挂载文件或者环境变量的形式来使用。
 
 ## 示例
 
 
-### 例如有以下ConfigMap
+### 例如有以下 ConfigMap
 
-![configmap示例](image/portal-configmap-tpl.png)
+![configmap 示例](image/portal-configmap-tpl.png)
 
 高级模式详情如下：
 
@@ -34,7 +34,7 @@ data:
 
 ### 使用方式：
 
-#### 1.填充环境变量
+#### 1. 填充环境变量
 
 ![](/portal-deployment-configmap.png?classes=border,shadow)
 
@@ -54,8 +54,8 @@ spec:
         - name: SPECIAL_LEVEL_KEY
           valueFrom:
             configMapKeyRef:
-              name: example-config     #需要使用的ConfigMap名称，必须已经存在
-              key: example.property.1  #对应ConfigMap data 的key
+              name: example-config     #需要使用的 ConfigMap 名称，必须已经存在
+              key: example.property.1  #对应 ConfigMap data 的 key
   restartPolicy: Never
 ```
 
@@ -65,7 +65,7 @@ spec:
 SPECIAL_LEVEL_KEY=hello
 ```
 
-#### 2.设置容器启动命令行参数
+#### 2. 设置容器启动命令行参数
 
 **仅支持高级模式**
 
@@ -99,7 +99,7 @@ spec:
 hello world
 ```
 
-####  3.挂载ConfigMap到文件
+####  3. 挂载 ConfigMap 到文件
 
 **仅支持高级模式**
 
@@ -143,15 +143,15 @@ etc
     property.3=value-3    
 ```
 > **注意：** 
-- ConfigMap必须在使用之前被创建，如果引用了一个不存在的configMap，将会导致Pod无法启动
-- ConfigMap只能被相同namespace内的应用使用。
+- ConfigMap 必须在使用之前被创建，如果引用了一个不存在的 configMap，将会导致 Pod 无法启动
+- ConfigMap 只能被相同 namespace 内的应用使用。
 
-#####  3.1挂载ConfigMap到单个文件：
+#####  3.1 挂载 ConfigMap 到单个文件：
 
 **仅支持高级模式**
 
 
-假设我的项目结构如下(项目路径为/usr/local)：
+假设我的项目结构如下 (项目路径为 /usr/local)：
 
 ```
 .
@@ -163,10 +163,10 @@ etc
 └── main.go
 ```
 
-我只想把app.conf文件从ConfigMap挂载进来，其他文件保持不变，现在应该怎么做呢？
+我只想把 app.conf 文件从 ConfigMap 挂载进来，其他文件保持不变，现在应该怎么做呢？
 好，我们开始。
 
-假设我的ConfigMap如下：
+假设我的 ConfigMap 如下：
 
 ```yaml
 apiVersion: v1
@@ -179,7 +179,7 @@ data:
 
 - 第一种方式：
 
-可以使用下面的定义文件使用ConfigMap：
+可以使用下面的定义文件使用 ConfigMap：
 
 ```yaml
 apiVersion: v1
@@ -200,7 +200,7 @@ spec:
       name: test-cfgmap
 ```
 
-> 注意，ConfigMap的key、 volumeMounts.mountPath和volumeMounts.subPath名称一定要保持一致，否则会挂载不成功。
+> 注意，ConfigMap 的 key、 volumeMounts.mountPath 和 volumeMounts.subPath 名称一定要保持一致，否则会挂载不成功。
 
 - 第二种方式：
 
@@ -226,22 +226,22 @@ spec:
         path: app.conf
 ```
 
-> 注意，这种方式使用ConfigMap，就不再要求 ConfigMap的key跟挂载的文件名必须一致，但需要在items指定key和path对应关系。
+> 注意，这种方式使用 ConfigMap，就不再要求 ConfigMap 的 key 跟挂载的文件名必须一致，但需要在 items 指定 key 和 path 对应关系。
 
 - 其它方式：
 
-当然，如果你愿意，你也可以挂载ConfigMap到一个其它**路径**，然后通过软连接的方式链接到你需要的文件。
+当然，如果你愿意，你也可以挂载 ConfigMap 到一个其它 ** 路径 **，然后通过软连接的方式链接到你需要的文件。
 
-### 实际使用例子（Redis配置）：
+### 实际使用例子（Redis 配置）：
 
-例如当我们需要按照如下配置来启动Redis
+例如当我们需要按照如下配置来启动 Redis
 
 ```
 maxmemory 2mb
 maxmemory-policy allkeys-lru
 ```
 
-首先，让我们来创建一个ConfigMap：
+首先，让我们来创建一个 ConfigMap：
 
 ```yaml
 apiVersion: v1
@@ -255,7 +255,7 @@ metadata:
   namespace: default
 ```
 
-下面我们来创建一个Pod来使用它：
+下面我们来创建一个 Pod 来使用它：
 
 ```yaml
 apiVersion: v1
@@ -283,7 +283,7 @@ spec:
           path: redis.conf     #指定生成的配置文件名称
 ```
 
-当我们创建完Pod后，进入它：
+当我们创建完 Pod 后，进入它：
 生成的配置文件如下：
 
 ```
@@ -291,14 +291,14 @@ redis-master
 `-- redis.conf -> ..data/redis.conf
 ```
 
-我们发现在redis-master 目录下生成了一个文件redis.conf ，对应我们上面path定义的文件名。输出一下redis.conf内容：
+我们发现在 redis-master 目录下生成了一个文件 redis.conf ，对应我们上面 path 定义的文件名。输出一下 redis.conf 内容：
 
 ```
 maxmemory 2mb
 maxmemory-policy allkeys-lru
 ```
 
-下面我们看一下redis的配置：
+下面我们看一下 redis 的配置：
 
 ```
 $ kubectl exec -it redis redis-cli
@@ -312,4 +312,4 @@ $ kubectl exec -it redis redis-cli
 
 符合我们的预期。
 
-> **注意：** 虽然使用configMap可以很方便的把我们配置文件放入到容器中，但一定注意配置文件的大小，（尽量控制在1M以内）更不能滥用ConfigMap，否则可能会给apiserver和etcd造成较大压力，影响整个集群。
+> **注意：** 虽然使用 configMap 可以很方便的把我们配置文件放入到容器中，但一定注意配置文件的大小，（尽量控制在 1M 以内）更不能滥用 ConfigMap，否则可能会给 apiserver 和 etcd 造成较大压力，影响整个集群。

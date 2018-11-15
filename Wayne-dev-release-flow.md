@@ -9,7 +9,7 @@ brew install gnu-sed
 export PATH="/usr/local/opt/gnu-sed/bin/$PATH"
 ```
 
-发版流程使用了 git extras([github 地址](https://github.com/tj/git-extras)),请一并确保安装。
+发版流程使用了 git extras([github 地址](https://github.com/tj/git-extras)), 请一并确保安装。
 
 ## 正常流程
 
@@ -36,7 +36,7 @@ hotfix 分支用于修复 bug，如非 bug，禁止使用 hotfix 分支。hotfix
 
 以下介绍发布版本的流程。
 
-发布修订版和先行版需要在对应的 release 分支上进行，如果升级主版本号和此版本号，则需要从 master 分支上重新 checkout 对应的 release 分支（因为对应的release 分支并不存在）。
+发布修订版和先行版需要在对应的 release 分支上进行，如果升级主版本号和此版本号，则需要从 master 分支上重新 checkout 对应的 release 分支（因为对应的 release 分支并不存在）。
 
 
 -  切换到 release 分支，保持当前代码最新。
@@ -59,7 +59,7 @@ git pull
 
 wayne 的版本格式是 x.y.z 的形式，只允许通过 bump.sh 来创建版本。
 
-wayne 可以传递一个参数，如果不传递，默认进行修订版更新，即 z=z+1。 用户可以传递一个 x.y.z 格式的版本，也可以传递major、minor或者patch，分别对应着主版本号、次版本号和修订版本号更新。
+wayne 可以传递一个参数，如果不传递，默认进行修订版更新，即 z=z+1。 用户可以传递一个 x.y.z 格式的版本，也可以传递 major、minor 或者 patch，分别对应着主版本号、次版本号和修订版本号更新。
 
 假定当前版本是 1.2.3：
 

@@ -2,9 +2,9 @@
 
 ## 简介
 
-当需要存储一些非敏感配置数据时可以使用ConfigMap，当你想要存储一些敏感数据时使用Secret，例如（passwords, OAuth tokens, ssh keys, credentials等）
+当需要存储一些非敏感配置数据时可以使用 ConfigMap，当你想要存储一些敏感数据时使用 Secret，例如（passwords, OAuth tokens, ssh keys, credentials 等）
 
-### 例如有以下Secret
+### 例如有以下 Secret
 
 ![](image/portal-secret-tpl.png?classes=border,shadow)
 
@@ -25,11 +25,11 @@ data:
   password: MWYyZDFlMmU2N2Rm
 ```
 
-> **注意：** 在表单上Secret的值直接填写明文，但在高级模式下Secret 的value必须经过base64。普通模式下填写明文平台会自动转换。 
+> **注意：** 在表单上 Secret 的值直接填写明文，但在高级模式下 Secret 的 value 必须经过 base64。普通模式下填写明文平台会自动转换。 
 
 ### 使用方式：
 
-####  1.通过环境变量使用
+####  1. 通过环境变量使用
 
 ![](image/portal-deployment-secret.png?classes=border,shadow)
 
@@ -48,8 +48,8 @@ spec:
         - name: SECRET_USERNAME
           valueFrom:
             secretKeyRef:
-              name: example-secret   #指定secret名称
-              key: username    #要使用的key
+              name: example-secret   #指定 secret 名称
+              key: username    #要使用的 key
         - name: SECRET_PASSWORD
           valueFrom:
             secretKeyRef:
@@ -64,7 +64,7 @@ $ echo $SECRET_PASSWORD
 1f2d1e2e67df
 ```
 
-####  2.挂载到文件
+####  2. 挂载到文件
 
 **仅支持高级模式**
 
@@ -85,11 +85,11 @@ spec:
   volumes:
   - name: foo
     secret:
-      defaultMode: 420      #0644默认文件权限，由于json文件不支持八进制，使用json时应使用十进制
+      defaultMode: 420      #0644 默认文件权限，由于 json 文件不支持八进制，使用 json 时应使用十进制
       secretName: example-secret
 ```
 
-运行结果：在/etc/foo/目录下生成两个文件username和password   
+运行结果：在 /etc/foo/ 目录下生成两个文件 username 和 password   
 
 ```
 foo/
@@ -99,10 +99,10 @@ foo/
 #cat password      1f2d1e2e67df
 ```
 
-> **注意：**  自动更新： 当Secrets被更新时，已经挂载的pod不会立即更新，而要等待kubelete检查周期，kubelet会定期检查secret变化并更新它。
+> **注意：**  自动更新： 当 Secrets 被更新时，已经挂载的 pod 不会立即更新，而要等待 kubelete 检查周期，kubelet 会定期检查 secret 变化并更新它。
 
 
-####  3.拉取镜像
+####  3. 拉取镜像
 
 ```yaml
 apiVersion: v1
@@ -121,7 +121,7 @@ data:
 {
 	"auths": {
 		"image-test": {
-			"auth": "cm9vdDpyb290",   #  密文为"root:root"base64的结果
+			"auth": "cm9vdDpyb290",   #  密文为 "root:root"base64 的结果
 			"email": ""
 		}
 	}
@@ -153,12 +153,12 @@ metadata:
   name: client-certs
   namespace: default
 data:
-  ca.pem: *** #实际使用请替换成经过base64加密后的内容
+  ca.pem: *** #实际使用请替换成经过 base64 加密后的内容
   kubernetes.pem: ***
   kubernetes-key.pem: ***
 ```
 
-使用deployment部署：
+使用 deployment 部署：
 
 ```yaml
 apiVersion: extensions/v1beta1

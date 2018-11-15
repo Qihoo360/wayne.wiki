@@ -10,11 +10,11 @@
 
 项目元数据说明：
 
-```json
+```
 {
-  // 访问模式，如果配置了beta模式，则点击项目详情自动跳转到beta域名
+  // 访问模式，如果配置了 beta 模式，则点击项目详情自动跳转到 beta 域名
   "mode": "beta",
-  // 项目内资源名称拼接规则，此配置会覆盖全局数据库配置system.api-name-generate-rule
+  // 项目内资源名称拼接规则，此配置会覆盖全局数据库配置 system.api-name-generate-rule
   "system.api-name-generate-rule":"none"
 }
 ```
