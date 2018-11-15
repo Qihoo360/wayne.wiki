@@ -24,6 +24,8 @@ $ http://yourip:NodePort
 
 ```bash
 $ go get github.com/Qihoo360/wayne
+$ cd $GOPATH/src/github.com/Qihoo360/wayne
+$ git submodule update --init --recursive
 ```
 
 **启动后端服务：**

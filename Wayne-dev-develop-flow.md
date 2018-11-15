@@ -47,9 +47,14 @@ $ cd src/backend && bee migrate -driver=mysql -conn="root:root@tcp(127.0.0.1:330
 
 克隆 Wayne 仓库到 **$GOPATH/src/github.com/Qihoo360/wayne**
 
+```bash
+$ go get github.com/Qihoo360/wayne
+$ cd $GOPATH/src/github.com/Qihoo360/wayne
+```
+
 在 wayne 目录下，执行如下操作：
 ```bash
-$ git submodule update # 安装 Wayne 官方推荐 plugins
+$ git submodule update --init --recursive # 安装 Wayne 官方推荐 plugins
 ```
 
 创建开发所需配置文件：
