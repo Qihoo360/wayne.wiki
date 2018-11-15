@@ -7,7 +7,7 @@
     - [Wayne 开发流程](Wayne-dev-develop-flow)
     - [Wayne 发版流程](Wayne-dev-release-flow)
 
-- 业务开发者使用指南
+- 业务维护者（开发/运维/测试工程师等）使用指南
     - [Namespace(部门)](Wayne-portal-namespace)
     - [App(项目)](Wayne-portal-app)
     - [Deployment(部署)](Wayne-portal-deployment)
