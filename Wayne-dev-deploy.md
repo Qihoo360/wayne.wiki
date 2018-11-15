@@ -53,7 +53,7 @@ $ cd src/frontend  && npm install
 $ make run-frontend
 ```
 
-现在你可以通过 http://localhost:4200 访问 Wayne 服务了 !
+现在你可以通过 http://127.0.0.1:4200 访问 Wayne 服务了 !
 
 > 警告： 这种启动方式在性能上存在很大问题，仅限于开发测试阶段使用，请不要在生产环境使用！
 
@@ -83,7 +83,7 @@ $ docker pull 360cloud/wayne
 $ docker run --rm -v dev.conf:/opt/wayne/conf/dev.conf -p 8080:8080 360cloud/wayne /opt/wayne/backend apiserver
 ```
 
-通过上述命令，您可以从通过 http://27.0.0.1:8080 访问本地 Wayne。
+通过上述命令，您可以从通过 http://127.0.0.1:8080 访问本地 Wayne。
 
 > 注意：请注意挂载本地 dev.conf,关于配置文件的编写方式，请参照 [配置文件](Wayne-dev-configuration)
 
