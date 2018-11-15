@@ -3,6 +3,7 @@
     - [Wayne 名词解释](Wayne-dev-concept)
     - [Wayne 配置文件](Wayne-dev-configuration)
     - [Wayne 部署文档 [重要]](Wayne-dev-deploy)
+    - [FAQ](FAQ)
     - [Wayne 开发流程](Wayne-dev-develop-flow)
     - [Wayne 发版流程](Wayne-dev-release-flow)
 
