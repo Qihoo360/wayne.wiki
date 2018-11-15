@@ -3,6 +3,10 @@
 ## 最佳实践
 > 生产环境中推荐使用 kubernetes 部署
 
+```bash
+$ git clone https://github.com/Qihoo360/wayne
+```
+
 在 hack/kubernetes 目录中配置好 configmap.yaml，deployment.yaml,service.yaml 为 Wayne 的配置 , 执行下面命令即可：
 
 ```bash
@@ -55,7 +59,7 @@ $ make run-frontend
 
 > 默认管理员账号 admin:admin, 正式环境一定注意修改 admin 密码，详细配置参考配置文档 [集群配置](Wayne-admin-cluster)
 
-** 启动 worker 组件：**
+**启动 worker 组件：**
 
 > Makefile 中默认启动的 worker 组件是 AuditWorker，官方目前提供了另一个 worker 组件是 Webhook，如需启动，只需把该变量换成 WebhookWorker 即可。
 
@@ -76,5 +80,10 @@ $ make swagger-openapi
 
 ```bash
 $ docker pull 360cloud/wayne
+$ docker run --rm -v dev.conf:/opt/wayne/conf/dev.conf -p 8080:8080 360cloud/wayne /opt/wayne/backend apiserver
 ```
+
+通过上述命令，您可以从通过 http://27.0.0.1:8080 访问本地 Wayne。
+
+> 注意：请注意挂载本地 dev.conf,关于配置文件的编写方式，请参照 [配置文件](Wayne-dev-configuration)
 
