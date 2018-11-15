@@ -1,9 +1,9 @@
 ## Wayne 是什么？
 
-Wayne 是一个基于 Web 的 [Kubernetes](https://kubernetes.io) **多集群管理平台**，提供远远超出常规 dashboard 的体验。Wayne 便于用户运行和管理多个 kubernetes 集群的应用，通过可视化 k8s 对象模板编辑的方式，降低业务接入和上云成本
+Wayne 是一个基于 Web 的 [Kubernetes](https://kubernetes.io) **多集群管理平台**，提供远远超出常规 dashboard 的体验。Wayne 便于用户运行和管理多个 kubernetes 集群的应用，通过可视化 k8s 对象模板编辑的方式，降低业务接入和上云成本，
 通过加入完整的权限管理系统，适应多租户场景，是一款适合企业级集群使用的**发布平台**。
 
-Wayne 已大规模服务于 360 搜索，承载了公司绝大部分业务，稳定管理了上万个容器。
+> Wayne 已大规模服务于 360 搜索，承载了公司绝大部分业务，稳定管理了上万个容器。
 
 ![](image/dashboard-ui.png?classes=border,shadow)
 
