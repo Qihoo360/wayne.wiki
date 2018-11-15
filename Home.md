@@ -1,6 +1,7 @@
 ## Wayne 是什么？
 
-Wayne 是一个开源的、通用的、基于 Web 的 [Kubernetes](https://kubernetes.io) 多集群管理平台。允许用户同时运行和管理多个 Kubernetes 集群的应用，同时支持 json 和 yaml 两种模式编辑 kubernetes 模版，并且具有完整的权限管理系统，适应多租户场景。
+Wayne 是一个基于 Web 的 [Kubernetes](https://kubernetes.io) **多集群管理平台**，提供远远超出常规 dashboard 的体验。Wayne 便于用户运行和管理多个 kubernetes 集群的应用，通过可视化 k8s 对象模板编辑的方式，降低业务接入和上云成本
+通过加入完整的权限管理系统，适应多租户场景，是一款适合企业级集群使用的**发布平台**。
 
 ![](image/dashboard-ui.png?classes=border,shadow)
 
@@ -37,5 +38,5 @@ Wayne文档包含以下三类文档：
 
 - 概述：包含 Wayne 的整体介绍，并包含本项目开发、部署、发版等流程规范和约定，供 Wayne 开发者使用。
 - 管理员后台指南：指导 kubernetes 集群运维团队将线上集群和 Wayne 集成起来，并介绍相关管理功能。
-- 业务开发者使用指南： 指导上云业务开发者如何使用 Wayne 部署自己开发的业务到 kubernetes 集群中。
+- 业务维护者（开发/运维/测试工程师等）使用指南： 指导上云业务开发者如何使用 Wayne 部署自己开发的业务到 kubernetes 集群中。
 
