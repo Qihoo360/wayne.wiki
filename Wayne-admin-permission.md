@@ -14,7 +14,6 @@ Wayne 使用 RBAC（role-based access control）模式进行权限验证。
 点击权限-> 用户列表 可以看到当前系统所有的用户列表。系统默认使用 DB 方式登录，如果要禁用 DB 方式登录配置 src/backend/conf/app.conf
 文件 EnableDBLogin = false 即可禁用 DB 登录。如果需要使用 ldap 登录，需要在配置文件中配置 ldap 相关参数。
 
-![](/permission.png?classes=border,shadow)
 
 点击创建用户可以添加新用户。点击列表左侧三个点会显示相应的操作，可以重置登录密码（仅在 DB 模式登录时有效），设置用户为系统管理员删除用户等。
 
