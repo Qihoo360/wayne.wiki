@@ -86,7 +86,7 @@ $ ldap_connection_timeout = 30
 
 - EnableRobin: 是否启用 Robin 相关功能
 
-** 开放平台相关 **
+**开放平台相关**
 
 - EnableApiKeys: 是否启用开放平台相关功能
 
