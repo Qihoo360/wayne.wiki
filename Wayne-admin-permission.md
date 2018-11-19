@@ -40,7 +40,7 @@ Wayne 使用 RBAC（role-based access control）模式进行权限验证。
 
 ![](image/namespace-permission.gif?classes=border,shadow)
 
-点击 ** 关联部门用户 ** 输入用户名，选择要赋予的权限，点击确定即可。赋予部门管理员权限的用户可以自行管理改部门下所有用户。
+点击 **关联部门用户** 输入用户名，选择要赋予的权限，点击确定即可。赋予部门管理员权限的用户可以自行管理改部门下所有用户。
 
 ### 项目用户管理
 
