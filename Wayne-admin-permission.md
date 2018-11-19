@@ -14,6 +14,7 @@ Wayne 使用 RBAC（role-based access control）模式进行权限验证。
 点击权限-> 用户列表 可以看到当前系统所有的用户列表。系统默认使用 DB 方式登录，如果要禁用 DB 方式登录配置 src/backend/conf/app.conf
 文件 EnableDBLogin = false 即可禁用 DB 登录。如果需要使用 ldap 登录，需要在配置文件中配置 ldap 相关参数。
 
+![](image/permission.png?classes=border,shadow)
 
 点击创建用户可以添加新用户。点击列表左侧三个点会显示相应的操作，可以重置登录密码（仅在 DB 模式登录时有效），设置用户为系统管理员删除用户等。
 
@@ -37,9 +38,9 @@ Wayne 使用 RBAC（role-based access control）模式进行权限验证。
  
 管理员后台配置好用户角色和权限后，切换到前台需要授权的 Namespace，点击部门管理-> 成员管理：
 
-![](/namespace-permission.gif?classes=border,shadow)
+![](image/namespace-permission.gif?classes=border,shadow)
 
-点击 ** 关联部门用户 ** 输入用户名，选择要赋予的权限，点击确定即可。赋予部门管理员权限的用户可以自行管理改部门下所有用户。
+点击 **关联部门用户** 输入用户名，选择要赋予的权限，点击确定即可。赋予部门管理员权限的用户可以自行管理改部门下所有用户。
 
 ### 项目用户管理
 
