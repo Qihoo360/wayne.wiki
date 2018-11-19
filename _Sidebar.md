@@ -38,7 +38,7 @@
    - [通知](Wayne-admin-notification)
    
 - 其他
-   - [贡献者](contributor)
+   - [贡献者](contributors)
    
 
     
