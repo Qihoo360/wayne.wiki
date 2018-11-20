@@ -2,10 +2,10 @@
 
 #### 集群配置完无法创建部署
 ![](image/faq_no_cluster.png?classes=border,shadow)
-解决方案：需要先在后台配置Namespace可用集群才可以创建部署。
+解决方案：需要先在后台配置 Namespace 可用集群才可以创建部署。
 
 ## MySQL
-#### MySQL5.7报错this is incompatible with sql_mode=only_full_group_by
-解决方案：配置MySQL sql_mode。详见：[https://blog.csdn.net/yalishadaa/article/details/72861737](https://blog.csdn.net/yalishadaa/article/details/72861737)
+#### MySQL5.7 报错 this is incompatible with sql_mode=only_full_group_by
+解决方案：配置 MySQL sql_mode。详见：[https://blog.csdn.net/yalishadaa/article/details/72861737](https://blog.csdn.net/yalishadaa/article/details/72861737)
 
 ## Troubleshooting
