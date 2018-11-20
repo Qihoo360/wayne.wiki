@@ -1,5 +1,5 @@
 ## Operating
-- 集群配置完无法创建部署
+- ##### 集群配置完无法创建部署
 
 ![](image/faq_no_cluster.png?classes=border,shadow)
 
