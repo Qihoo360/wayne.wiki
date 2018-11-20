@@ -3,9 +3,9 @@
     - [Wayne 名词解释](Wayne-dev-concept)
     - [Wayne 配置文件](Wayne-dev-configuration)
     - [Wayne 部署文档 [重要]](Wayne-dev-deploy)
-    - [FAQ](FAQ)
     - [Wayne 开发流程](Wayne-dev-develop-flow)
     - [Wayne 发版流程](Wayne-dev-release-flow)
+    - [FAQ](FAQ)
 
 - 业务维护者（开发/运维/测试工程师等）使用指南
     - [Namespace(部门)](Wayne-portal-namespace)
