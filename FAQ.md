@@ -1,7 +1,7 @@
 
 - **1.MySQL5.7报错this is incompatible with sql_mode=only_full_group_by**
 
-解决方案：配置MySQL sql_mode。详见：(https://blog.csdn.net/yalishadaa/article/details/72861737)[https://blog.csdn.net/yalishadaa/article/details/72861737]
+解决方案：配置MySQL sql_mode。详见：[https://blog.csdn.net/yalishadaa/article/details/72861737](https://blog.csdn.net/yalishadaa/article/details/72861737)
 
 - **2.集群配置完无法创建部署**
 
