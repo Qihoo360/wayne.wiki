@@ -45,7 +45,9 @@ Wayne文档包含以下三类文档：
 - 管理员后台指南：指导 kubernetes 集群运维团队将线上集群和 Wayne 集成起来，并介绍相关管理功能。
 - 业务维护者（开发/运维/测试工程师等）使用指南： 指导上云业务开发者如何使用 Wayne 部署自己开发的业务到 kubernetes 集群中。
 
-## 加群讨论
+## 添加开发者进官方微信群（注明加群）
 
 <img src="https://raw.githubusercontent.com/wiki/Qihoo360/wayne/image/chengyumeng.jpeg" width="200">
 <img src="https://raw.githubusercontent.com/wiki/Qihoo360/wayne/image/wilhelmguo.jpeg" width="200">
+<img src="https://raw.githubusercontent.com/wiki/Qihoo360/wayne/image/yuchang.jpeg" width="200">
+<img src="https://raw.githubusercontent.com/wiki/Qihoo360/wayne/image/kofj.jpeg" width="200">
