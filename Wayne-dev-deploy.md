@@ -44,3 +44,13 @@ $ ssh-keygen -t rsa -b 2048 -f jwtRS256.key
 $ # Don't add passphrase
 $ openssl rsa -in jwtRS256.key -pubout -outform PEM -out jwtRS256.key.pub
 ```
+
+### 配置集群
+
+参考[集群配置](Wayne-admin-cluster)配置好Kubernetes集群访问信息。
+
+### 配置Namespace可访问集群
+
+必须配置Namespace可访问集群才可在前台创建相关的资源。
+
+详见[Namespace配置](Wayne-admin-namespace)。

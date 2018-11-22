@@ -24,8 +24,8 @@
      
 - 管理员后台指南
    - [集群配置](Wayne-admin-cluster)
-   - [权限管理](Wayne-admin-permission)
    - [Namespace(部门)](Wayne-admin-namespace)
+   - [权限管理](Wayne-admin-permission)
    - [App(项目)](Wayne-admin-app)
    - [Deployment(部署)](Wayne-admin-deployment)
    - [Statefulset(状态副本集)](Wayne-admin-statefulset)
