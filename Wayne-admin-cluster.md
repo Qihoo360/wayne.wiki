@@ -50,7 +50,7 @@ current-context: k8s-dev-context
  
  ```yaml
  # 可选 
- # 由于当前Wayne并没有完全管理Kubernetes资源（后续会完全管理Kubernetes资源），系统集成了 Kubernetes Dashboard 方便查看 Kubernetes 资源。
+ # 由于当前 Wayne 并没有完全管理 Kubernetes 资源（后续会完全管理 Kubernetes 资源），系统集成了 Kubernetes Dashboard 方便查看 Kubernetes 资源。
  # 此地址 schema 必须与平台一致，例如平台使用 https 部署，则 kubernetesDashboard 地址也必须为 https
  kubernetesDashboard: 'http://10.10.10.10'
  # 可选
