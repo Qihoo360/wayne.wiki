@@ -4,6 +4,7 @@
     - [Wayne 配置文件](Wayne-dev-configuration)
     - [Wayne 部署文档 [重要]](Wayne-dev-deploy)
     - [Wayne 开发流程](Wayne-dev-develop-flow)
+    - [Wayne 升级迁移流程](Wayne-dev-db-migration)
     - [Wayne 发版流程](Wayne-dev-release-flow)
     - [FAQ](FAQ)
 

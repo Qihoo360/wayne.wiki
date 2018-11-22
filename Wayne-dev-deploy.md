@@ -4,20 +4,43 @@
 
 > 生产环境中推荐使用 kubernetes 部署
 
+### 克隆代码仓库
+
 ```bash
 $ git clone https://github.com/Qihoo360/wayne
 ```
 
-在 hack/kubernetes/configmap.yaml中按照[配置文档](Wayne-admin-cluster)配置好相关的配置（例如数据库链接等信息）
+### 安装依赖环境（可选）
 
-> 一定要按照配置文档正确配置所有信息，否则可能会导致服务无法启动
+Wayne 依赖 MySQL 和 RabbitMQ，其中 MySQL 是必须的服务，用户存储系统的各种数据，RabbitMQ 是可选的，主要用户扩展审计功能使用。
 
 ```bash
-$ kubectl apply -f hack/kubernetes
+$ kubectl apply -f hack/kubernetes/dependency
+```
+
+> 数据未进行持久化，生产环境一定要做数据持久化，避免数据丢失
+
+### 配置configmap
+
+在 hack/kubernetes/wayne/configmap.yaml中按照[配置文档](Wayne-admin-cluster)配置好相关的信息（例如数据库链接等信息）
+
+> 如果使用的是hack/kubernetes/dependency中启动的MySQL 和 RabbitMQ 服务，可以暂时不修改配置文件。默认配置文件中通过集群内部域名访问MySQL 和 RabbitMQ。
+
+### 启动Wayne
+
+```bash
+$ kubectl apply -f hack/kubernetes/wayne
 ```
 
 现在可以通过下面地址访问:
 
 ```bash
 $ http://yourip:NodePort
+```
+
+> 由于前后端使用 JWT Token 通信，生产环境一定要重新生成 RSA 文件，确保安全。生成 rsa 加密对命令如下：
+```bash
+$ ssh-keygen -t rsa -b 2048 -f jwtRS256.key
+$ # Don't add passphrase
+$ openssl rsa -in jwtRS256.key -pubout -outform PEM -out jwtRS256.key.pub
 ```
