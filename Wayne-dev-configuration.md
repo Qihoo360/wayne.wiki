@@ -34,8 +34,8 @@ $ include "dev.conf"
 此处设置会自动在Deployment，Service等资源上添加相应label
 
 - AppLabelKey: 项目名称标签，默认值：wayne-app
-NamespaceLabelKey： 项目所在命名空间标签，默认值：wayne-ns
-PodAnnotationControllerKindLabelKey： 资源类型Annotation，默认值： wayne.cloud/controller-kind
+- NamespaceLabelKey： 项目所在命名空间标签，默认值：wayne-ns
+- PodAnnotationControllerKindLabelKey： 资源类型Annotation，默认值： wayne.cloud/controller-kind
 
 **数据库配置**
 
