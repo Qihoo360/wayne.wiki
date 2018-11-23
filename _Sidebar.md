@@ -4,6 +4,7 @@
     - [Wayne 配置文件](Wayne-dev-configuration)
     - [Wayne 部署文档 [重要]](Wayne-dev-deploy)
     - [Wayne 开发流程](Wayne-dev-develop-flow)
+    - [Wayne 升级迁移流程](Wayne-dev-db-migration)
     - [Wayne 发版流程](Wayne-dev-release-flow)
     - [FAQ](FAQ)
 
@@ -23,8 +24,8 @@
      
 - 管理员后台指南
    - [集群配置](Wayne-admin-cluster)
-   - [权限管理](Wayne-admin-permission)
    - [Namespace(部门)](Wayne-admin-namespace)
+   - [权限管理](Wayne-admin-permission)
    - [App(项目)](Wayne-admin-app)
    - [Deployment(部署)](Wayne-admin-deployment)
    - [Statefulset(状态副本集)](Wayne-admin-statefulset)
