@@ -28,15 +28,14 @@ $ kubectl apply -f hack/kubernetes/dependency
 
 ### 启动Wayne
 
+> 注意：系统会自动创建数据库并初始化数据，请勿手动创建数据库，否则系统检测到数据库已存在会跳过数据初始化步骤！
+
 ```bash
 $ kubectl apply -f hack/kubernetes/wayne
 ```
 
-现在可以通过下面地址访问:
+现在可以通过 **http://yourip:NodePort** 访问Wayne平台，默认管理员账号 admin:admin。
 
-```bash
-$ http://yourip:NodePort
-```
 
 > 由于前后端使用 JWT Token 通信，生产环境一定要重新生成 RSA 文件，确保安全。生成 rsa 加密对命令如下：
 ```bash
