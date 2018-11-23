@@ -29,31 +29,13 @@ $ include "dev.conf"
 - RsaPublicKey: RsaPublicKey 文件路径，用于 JWT Token 解密。
 - TokenLifeTime: Token 有效期，秒。
 
-**Oauth 2.0 登录配置**
-```conf
-$ [auth.qihoo]
-$ enabled = false
-$ client_id = client
-$ client_secret = secret
-$ auth_url = https://example.com/oauth2/v1/authorize
-$ token_url = https://example.com/oauth2/v1/token
-$ api_url = https://example.com/oauth2/v1/userinfo
-```
-> 配置中 auth.qihoo 模块即为基于 Oauth 2.0 标准的授权登录，如需使用 Oauth 2.0 登录，请配置该模块。 
+**标签设置**
 
-**LDAP 登录配置**
-```conf
-$ [auth.ldap]
-$ enabled = false
-$ ldap_url = ldap://127.0.0.1
-$ ldap_search_dn = "cn=admin,dc=example,dc=com"
-$ ldap_search_password = admin
-$ ldap_base_dn = "dc=example,dc=com"
-$ ldap_filter =
-$ ldap_uid = cn
-$ ldap_scope = 2
-$ ldap_connection_timeout = 30
-```
+此处设置会自动在Deployment，Service等资源上添加相应label
+
+- AppLabelKey: 项目名称标签，默认值：wayne-app
+NamespaceLabelKey： 项目所在命名空间标签，默认值：wayne-ns
+PodAnnotationControllerKindLabelKey： 资源类型Annotation，默认值： wayne.cloud/controller-kind
 
 **数据库配置**
 
@@ -111,6 +93,44 @@ $ ldap_connection_timeout = 30
 - BetaUrl: https://beta.wayne.cloud
 - AppUrl: https://www.wayne.cloud
 
+
+**Oauth 2.0 登录配置**
+```conf
+$ [auth.qihoo]
+$ enabled = false
+$ client_id = client
+$ client_secret = secret
+$ auth_url = https://example.com/oauth2/v1/authorize
+$ token_url = https://example.com/oauth2/v1/token
+$ api_url = https://example.com/oauth2/v1/userinfo
+```
+> 配置中 auth.qihoo 为 Oauth2 示例授权登录，如需使用自定义 Oauth2 授权，需自行实现，参照：
+src/backend/oauth2/qihoo.go 的实现
+
+**LDAP 登录配置**
+
+```conf
+$ [auth.ldap]
+$ enabled = false
+$ ldap_url = ldap://127.0.0.1
+$ ldap_search_dn = "cn=admin,dc=example,dc=com"
+$ ldap_search_password = admin
+$ ldap_base_dn = "dc=example,dc=com"
+$ ldap_filter =
+$ ldap_uid = cn
+$ ldap_scope = 2
+$ ldap_connection_timeout = 30
+```
+
+- enabled：enable LDAP login, true or false
+- ldap_url: The LDAP endpoint URL (e.g. ldaps://ldap.mydomain.com).
+- ldap_search_dn: The DN of a user who has the permission to search an LDAP/AD server (e.g. uid=admin,ou=people,dc=mydomain,dc=com).
+- ldap_search_pwd: The password of the user specified by ldap_search_dn.
+- ldap_base_dn: The base DN to look up a user, e.g. ou=people,dc=mydomain,dc=com.
+- ldap_filter:The search filter for looking up a user, e.g. (objectClass=person).
+- ldap_uid: The attribute used to match a user during a LDAP search, it could be uid, cn, email or other attributes.
+- ldap_scope: The scope to search for a user, 0-LDAP_SCOPE_BASE, 1-LDAP_SCOPE_ONELEVEL, 2-LDAP_SCOPE_SUBTREE. Default is 2.
+- ldap_connection_timeout: max connection timeout second.
 
 ## 数据库热配置
 
