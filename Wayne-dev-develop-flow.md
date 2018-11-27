@@ -30,12 +30,13 @@ $ docker-compose up -d rabbitmq
 
 ```bash
 $ go get github.com/Qihoo360/wayne
-$ cd $GOPATH/src/github.com/Qihoo360/wayne
 ```
 
-在 wayne 目录下，执行如下操作：
+初始化Wayne所需plugins，执行如下操作：
+
 ```bash
-$ git submodule update --init --recursive # 安装 Wayne 官方推荐 plugins
+$ cd $GOPATH/src/github.com/Qihoo360/wayne
+$ git submodule update --init --recursive 
 ```
 
 创建开发所需配置文件：
@@ -52,7 +53,6 @@ $ touch src/backend/conf/dev.conf
 
 **启动后端服务：**
 
-- 启动后端服务
 ```bash
 $ make run-backend
 ```

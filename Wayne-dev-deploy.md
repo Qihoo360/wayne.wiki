@@ -7,7 +7,7 @@
 ### 克隆代码仓库
 
 ```bash
-$ git clone https://github.com/Qihoo360/wayne
+$ go get https://github.com/Qihoo360/wayne
 ```
 
 ### 安装依赖环境（可选）
