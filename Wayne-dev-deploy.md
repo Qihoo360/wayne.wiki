@@ -7,8 +7,7 @@
 ### 克隆代码仓库
 
 ```bash
-$ mkdir -p $GOPATH/src/github.com/Qihoo360 && cd $GOPATH/src/github.com/Qihoo360
-$ git clone https://github.com/Qihoo360/wayne.git
+$ go get github.com/Qihoo360/wayne
 ```
 
 ### 安装依赖环境（可选）
