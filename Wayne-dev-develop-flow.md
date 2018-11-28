@@ -29,7 +29,8 @@ $ docker-compose up -d rabbitmq
 克隆 Wayne 仓库到 **$GOPATH/src/github.com/Qihoo360/wayne**
 
 ```bash
-$ go get github.com/Qihoo360/wayne
+$ mkdir -p $GOPATH/src/github.com/Qihoo360 && cd $GOPATH/src/github.com/Qihoo360
+$ git clone https://github.com/Qihoo360/wayne.git
 ```
 
 初始化Wayne所需plugins，执行如下操作：
