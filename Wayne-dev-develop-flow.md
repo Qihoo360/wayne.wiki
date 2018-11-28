@@ -62,7 +62,7 @@ $ make run-backend
 - 安装前端依赖
 
 ```bash
-$ cd src/frontend && npm install
+$ cd src/frontend && npm install --no-save
 ```
 
 - 启动前端服务
