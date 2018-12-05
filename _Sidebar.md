@@ -6,6 +6,7 @@
     - [Wayne 开发流程](Wayne-dev-develop-flow)
     - [Wayne 升级迁移流程](Wayne-dev-db-migration)
     - [Wayne 发版流程](Wayne-dev-release-flow)
+    - [Wayne 权限列表](Wayne-dev-permission)
     - [FAQ](FAQ)
 
 - 业务维护者（开发/运维/测试工程师等）使用指南
@@ -16,6 +17,7 @@
     - [Daemonset(守护进程集)](Wayne-portal-daemonset)
     - [Cronjob(计划任务)](Wayne-portal-cronjob)
     - [Service(负载均衡)](Wayne-portal-service)
+    - [Ingress](Wayne-portal-ingress)
     - [Configmap(配置集)](Wayne-portal-configmap)
     - [Secret(加密字典)](Wayne-portal-secret)
     - [PVC(存储索取)](Wayne-portal-pvc)
@@ -32,6 +34,7 @@
    - [Daemonset(守护进程集)](Wayne-admin-daemonset)
    - [Cronjob(计划任务)](Wayne-admin-cronjob)
    - [Service(负载均衡)](Wayne-admin-service)
+   - [Ingress](Wayne-admin-ingress)
    - [Configmap(配置集)](Wayne-admin-configmap)
    - [Secret(加密字典)](Wayne-admin-secret)
    - [PV(存储)](Wayne-admin-pv)
