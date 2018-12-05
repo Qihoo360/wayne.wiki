@@ -7,7 +7,7 @@
 ### 克隆代码仓库
 
 ```bash
-$ git clone https://github.com/Qihoo360/wayne
+$ go get github.com/Qihoo360/wayne
 ```
 
 ### 安装依赖环境（可选）
@@ -20,7 +20,37 @@ $ kubectl apply -f hack/kubernetes/dependency
 
 > 数据未进行持久化，生产环境一定要做数据持久化，避免数据丢失
 
-### 配置configmap
+### 数据库初始化
+
+- 自动初始化(推荐)
+
+Wayne启动会自动创建数据库并初始化数据，使用自动初始化数据库的方式请勿手动创建数据库，否则系统检测到数据库已存在会跳过数据初始化步骤！
+
+- 手动初始化
+
+如果您的环境不允许自动创建数据库，可以使用手动初始化数据的方式。
+
+1.创建数据库
+
+```sql
+CREATE DATABASE `wayne` CHARACTER SET utf8 COLLATE utf8_general_ci;
+```
+
+2.生成创建表结构sql
+
+```bash
+make sqlall
+```
+生成文件在 _dev/wayne.sql
+
+3.生成数据库初始化sql
+
+```bash
+make initdata
+```
+生成文件在 _dev/wayne-data.sql
+
+### 配置Configmap
 
 在 hack/kubernetes/wayne/configmap.yaml中按照[配置文档](Wayne-admin-cluster)配置好相关的信息（例如数据库链接等信息）
 
@@ -32,11 +62,8 @@ $ kubectl apply -f hack/kubernetes/dependency
 $ kubectl apply -f hack/kubernetes/wayne
 ```
 
-现在可以通过下面地址访问:
+现在可以通过 **http://yourip:NodePort** 访问Wayne平台，默认管理员账号 admin:admin。
 
-```bash
-$ http://yourip:NodePort
-```
 
 > 由于前后端使用 JWT Token 通信，生产环境一定要重新生成 RSA 文件，确保安全。生成 rsa 加密对命令如下：
 ```bash
