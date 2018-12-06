@@ -25,7 +25,7 @@
 <button> {{ 'BUTTON.ADD' | translate }} </button>
 ```
 
-- 更多细节可参考 [ng-translate](https://github.com/ngx-translate/core)
+- 更多细节可参考 [ngx-translate](https://github.com/ngx-translate/core)
 
 ### 开发脚本使用
 
@@ -48,5 +48,45 @@ $ node lang.js format zh-Hans
 目前翻译字段定义依据俩个标准来规范：
 - 常用模块，如 button，表格 title，列表 title，我们归为通用模块，符合原则是不受业务模块限制
 - 业务模块，如部署（DEPLOYMENT）, 状态副本集（STATEFULSET），我们提取出单独模块，并且后台字段符合后台业务加上 _ADMIN 命名方式，即（DEPLOYMENT_ADMIN）
+举例：
+``` json
+{
+  "DEPLOYMENT": {
+    "CREATE": "创建部署"
+  },
+  "DEPLOYMENT_ADMIN": {
+    "CREATE": "创建部署"
+  }
+}
+```
+
+#### 目前存在模块说明
+
+| 模块名 | 说明 |
+| ------- | --------- |
+| MESSAGE | 消息通知和提示信息的文案 |
+| LIMIT | 限制信息的文案 |
+| BUTTON | button 的文案 |
+| USER | 用户信息的文案 |
+| ACCOUNT | 账户的文案 |
+| MENU | 侧边栏 item 的文案 |
+| TITLE | table 和 label 标题的文案 |
+| TMP | 前台创建模板的通用文案 |
+| POD | POD 的文案 |
+| CLUSTER | 机房相关的文案 |
+| EVENT | 事件模块的文案 |
+| HISTORY | history 模块的文案 |
+| COPY | 复制相关的文案 |
+| ACTION | 行为相关的文案 |
+| UNIT | 单位相关的文案 |
+| PLACEHOLDER | placeholder 中的文案 |
+| PAGE | 分页相关的文案 |
+| RULE | 规则相关的文案 |
+| DEPLOYMENT - WEBHOOK | 前台部署到 webhook 模块的文案 |
+| DEPLOYMENT_ADMIN - WEBHOOK_ADMIN | 后台部署到 webhook 模块的文案 |
+
+#### 特殊说明
+
+> 对于label 和 input的placeholder 使用相同文案情况可以不单独提取到 PLACEHOLDER。
 
 更多命名规范请参考文档[名词解释](Wayne-dev-concept)
