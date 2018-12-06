@@ -7,6 +7,7 @@
     - [Wayne 升级迁移流程](Wayne-dev-db-migration)
     - [Wayne 发版流程](Wayne-dev-release-flow)
     - [Wayne 权限列表](Wayne-dev-permission)
+    - [Wayne 国际化](Wayne-dev-i18n)
     - [FAQ](FAQ)
 
 - 业务维护者（开发/运维/测试工程师等）使用指南
