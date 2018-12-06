@@ -82,11 +82,11 @@ $ node lang.js format zh-Hans
 | PLACEHOLDER | placeholder 中的文案 |
 | PAGE | 分页相关的文案 |
 | RULE | 规则相关的文案 |
-| DEPLOYMENT - WEBHOOK | 前台部署到 webhook 模块的文案 |
-| DEPLOYMENT_ADMIN - WEBHOOK_ADMIN | 后台部署到 webhook 模块的文案 |
+| DEPLOYMENT 至 WEBHOOK | 前台部署至 webhook 模块的文案 |
+| DEPLOYMENT_ADMIN 至 WEBHOOK_ADMIN | 后台部署至 webhook 模块的文案 |
 
 #### 特殊说明
 
-> 对于label 和 input的placeholder 使用相同文案情况可以不单独提取到 PLACEHOLDER。
+> 对于 label 和 input 的 placeholder 使用相同文案情况可以不单独提取到 PLACEHOLDER。
 
 更多命名规范请参考文档[名词解释](Wayne-dev-concept)
