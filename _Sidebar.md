@@ -10,7 +10,7 @@
 - 开发者指南
     - [Wayne 配置文件](Wayne-dev-configuration)
     - [Wayne 开发流程](Wayne-dev-develop-flow)
-    - [Wayne 代码规范](Wayne-dev-code-standards.md)
+    - [Wayne 代码规范](Wayne-dev-code-standards)
     - [Wayne 国际化](Wayne-dev-i18n)
 
 - 业务维护者（开发/运维/测试工程师等）使用指南
