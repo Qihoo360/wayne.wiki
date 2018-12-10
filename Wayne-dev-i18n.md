@@ -85,6 +85,29 @@ $ node lang.js format zh-Hans
 | DEPLOYMENT 至 WEBHOOK | 前台部署至 webhook 模块的文案 |
 | DEPLOYMENT_ADMIN 至 WEBHOOK_ADMIN | 后台部署至 webhook 模块的文案 |
 
+
+#### 项目开发进度
+
+| 进行中的模块 | 已完成的模块 |
+| ---------- | ---------- |
+| | 首页部门概览 |
+| | 首页项目列表 |
+| | 首页 APIKeys |
+| | 首页 Webhooks |
+| | 首页成员列表 |
+| | 前台项目概览 |
+| | 前台部署 |
+| | 前台状态副本集 |
+| | 前台守护进程集 |
+| | 前台计划任务 |
+| | 前台配置集 |
+| | 前台加密字典 |
+| | 前台 PVC |
+| | 前台成员管理 |
+| | 前台 APIKeys |
+| | 前台 Webhooks |
+
+
 #### 特殊说明
 
 > 对于 label 和 input 的 placeholder 使用相同文案情况可以不单独提取到 PLACEHOLDER。
