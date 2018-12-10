@@ -1,5 +1,56 @@
 # 代码规范
 
+## 代码目录结构
+
+``` 
+├── hack  // 构建或部署目录
+│   ├── build   // 构建相关
+│   │   ├── server  // 后端代码构建镜像
+│   │   └── ui      // 前端代码构建镜像
+│   └── kubernetes  // kubernetes 一键部署资源文件
+└── src  // 源码目录
+    ├── backend   // 后端代码
+    │   ├── client  // 与 Kubernetes 交互 Client
+    │   ├── cmd    // 组件启动入口
+    │   │   ├── apiserver  // 后台接口组件
+    │   │   └── worker   // 后台bus组件，用于审计和 Webhook
+    │   ├── common // 通用文件
+    │   ├── conf // 配置文件
+    │   ├── controllers // 控制层
+    │   │   ├── auth // 登录相关
+    │   │   ├── base  // Controller 父组件
+    │   │   ├── kubernetes // kubernetes 资源相关 Controller
+    │   │   ├── openapi // 开放平台 Controller
+    │   ├── database // 数据库相关操作工具
+    │   ├── health // 组件健康检查
+    │   ├── initial // 启动初始化准备
+    │   ├── models // 业务逻辑层，结构定义以及数据库交互
+    │   ├── oauth2 // OAuth2 登录具体实现
+    │   ├── plugins // 后端插件代码 
+    │   ├── resources // 与 Kubernetes 交互的业务逻辑层，所有与Kubernetes交互的逻辑均在此目录
+    │   ├── routers // 路由定义
+    │   ├── swagger // beego 生成的 Swagger 相关目录
+    │   ├── tests // 测试
+    │   ├── util // 工具类
+    │   ├── views // 视图层
+    │   └── workers // worker 相关，主要是审计和 webhook
+    │       ├── audit
+    │       └── webhook
+    ├── frontend // 前端代码
+    │   ├── e2e
+    │   │   └── src
+    │   ├── lib // 前端插件
+    │   └── src 
+    │       ├── app
+    │       │   ├── admin // 管理视图相关代码
+    │       │   ├── portal // 用户视图相关代码
+    │       │   └── shared // 通用组件代码
+    │       ├── assets // 资源文件
+    │       │   ├── i18n // 国际化文件
+    │       │   └── images
+    └── vendor // Glide 生成的vendor目录
+```
+
 ## Git 提交格式
 
 Git commit message 使用统一规范提交代码，添加相应的前缀，并且 message 可以使用一句话描述清楚本次提交的改动，禁止无意义的 commit 信息。
@@ -154,6 +205,7 @@ func Contents(filename string) (string, error) {
 ## 前端代码规范
 
 代码规范定义详见 [https://github.com/Qihoo360/wayne/blob/master/src/frontend/tslint.json](https://github.com/Qihoo360/wayne/blob/master/src/frontend/tslint.json)
+
 规范释义详见 [https://palantir.github.io/tslint/rules/](https://palantir.github.io/tslint/rules/)
 
 
