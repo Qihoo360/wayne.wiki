@@ -96,16 +96,28 @@ $ include "dev.conf"
 
 **Oauth 2.0 登录配置**
 ```conf
-$ [auth.qihoo]
+$ [auth.oauth2]
 $ enabled = false
+$ redirect_url = "https://www.wayne.cloud"
 $ client_id = client
 $ client_secret = secret
 $ auth_url = https://example.com/oauth2/v1/authorize
 $ token_url = https://example.com/oauth2/v1/token
 $ api_url = https://example.com/oauth2/v1/userinfo
+$ api_mapping = name:name,email:email,display:display
 ```
 > 配置中 auth.qihoo 为 Oauth2 示例授权登录，如需使用自定义 Oauth2 授权，需自行实现，参照：
-src/backend/oauth2/qihoo.go 的实现
+src/backend/oauth2/default.go 的实现
+
+- enabled：是否启用 OAuth2 登录，true or false
+- redirect_url：授权回调地址
+- client_id： OAuth2 client_id
+- client_secret： OAuth2 client_secret
+- auth_url： OAuth2 获取 Code URL
+- token_url：OAuth2 获取 Token URL
+- api_url：OAuth2 获取用户信息 URL
+- api_mapping：可选，OAuth2 授权中获取用户信息接口对应的字段，name 为用户名称，email 为用户邮箱，display 为用户别名, 
+例如 api_url 中返回的用户名称为 username，则配置为 name:username,email:email,display:display
 
 **LDAP 登录配置**
 

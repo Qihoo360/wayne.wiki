@@ -1,13 +1,17 @@
 - 概述
     - [Wayne 简介](Home)
     - [Wayne 名词解释](Wayne-dev-concept)
-    - [Wayne 配置文件](Wayne-dev-configuration)
     - [Wayne 部署文档 [重要]](Wayne-dev-deploy)
-    - [Wayne 开发流程](Wayne-dev-develop-flow)
     - [Wayne 升级迁移流程](Wayne-dev-db-migration)
     - [Wayne 发版流程](Wayne-dev-release-flow)
     - [Wayne 权限列表](Wayne-dev-permission)
     - [FAQ](FAQ)
+
+- 开发者指南
+    - [Wayne 配置文件](Wayne-dev-configuration)
+    - [Wayne 开发流程](Wayne-dev-develop-flow)
+    - [Wayne 代码规范](Wayne-dev-code-standards)
+    - [Wayne 国际化](Wayne-dev-i18n)
 
 - 业务维护者（开发/运维/测试工程师等）使用指南
     - [Namespace(部门)](Wayne-portal-namespace)
