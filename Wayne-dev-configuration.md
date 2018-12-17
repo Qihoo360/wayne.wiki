@@ -155,3 +155,5 @@ $ ldap_connection_timeout = 30
 - system.monitor-uri: 系统监控地址，用于从平台直接跳转 Grafana 监控平台，不如为空则不显示跳转监控按钮。URL 中的 {{app.name}} 将会自动替换为当前 App 名称。例如：此项配置为 https://github.com/{{app.name}} ，点击项目名称为 wayne 的查看监控按钮会自动跳转到 https://github.com/wayne
 
 - system.api-name-generate-rule: 资源名称生成规则，默认所有的资源名称都会自动拼接 App 名称，例如 App 名称为 wayne，创建部署时部署名称会自动拼接 wayne-前缀。可选值：join，none .join 表示自动拼接，none 表示保持原来的值。
+
+- system.oauth2-title: OAuth2 登录 title，前端登录界面开启 OAuth2 登录后按钮显示的内容，默认为 OAuth 2.0 Login。
