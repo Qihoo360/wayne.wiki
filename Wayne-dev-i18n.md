@@ -41,6 +41,14 @@ $ node lang.js fill
 $ node lang.js format zh-Hans
 ```
 
+#### 3. 排序 json 文件的 key
+``` bash
+// sort i18n 目录下所有 json 文件
+$ node lang.js sort
+// sort zh-Hans.json 文件
+$ node lang.js sort zh-Hans
+```
+
 ## 开发规范
 
 #### 开发说明
