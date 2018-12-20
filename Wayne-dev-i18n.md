@@ -59,12 +59,18 @@ $ node lang.js sort zh-Hans
 举例：
 ``` json
 {
-  "DEPLOYMENT": {
-    "CREATE": "创建部署"
-  },
-  "DEPLOYMENT_ADMIN": {
-    "CREATE": "创建部署"
-  }
+    "DEPLOYMENT": {
+        "CREATE": "创建部署"
+    },
+    "DEPLOYMENT_ADMIN": {
+        "CREATE": "创建部署"
+    },
+    "SHARED": {
+        "DIFF": {
+            "CHECK_DATA": "请检查数据",
+            "TRANS_ERROR": "模板切换失败，请检查数据"
+        }
+    }
 }
 ```
 
