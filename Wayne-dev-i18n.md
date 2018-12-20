@@ -67,8 +67,7 @@ $ node lang.js sort zh-Hans
     },
     "SHARED": {
         "DIFF": {
-            "CHECK_DATA": "请检查数据",
-            "TRANS_ERROR": "模板切换失败，请检查数据"
+            "CHECK_DATA": "请检查数据"
         }
     }
 }
