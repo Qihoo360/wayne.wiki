@@ -41,6 +41,14 @@ $ node lang.js fill
 $ node lang.js format zh-Hans
 ```
 
+#### 3. 排序 json 文件的 key
+``` bash
+// sort i18n 目录下所有 json 文件
+$ node lang.js sort
+// sort zh-Hans.json 文件
+$ node lang.js sort zh-Hans
+```
+
 ## 开发规范
 
 #### 开发说明
@@ -51,12 +59,17 @@ $ node lang.js format zh-Hans
 举例：
 ``` json
 {
-  "DEPLOYMENT": {
-    "CREATE": "创建部署"
-  },
-  "DEPLOYMENT_ADMIN": {
-    "CREATE": "创建部署"
-  }
+    "DEPLOYMENT": {
+        "CREATE": "创建部署"
+    },
+    "DEPLOYMENT_ADMIN": {
+        "CREATE": "创建部署"
+    },
+    "SHARED": {
+        "DIFF": {
+            "CHECK_DATA": "请检查数据"
+        }
+    }
 }
 ```
 
@@ -90,7 +103,7 @@ $ node lang.js format zh-Hans
 
 | 进行中的模块 | 已完成的模块 |
 | ---------- | ---------- |
-| | 首页部门概览 |
+| 后台部署 | 首页部门概览 |
 | | 首页项目列表 |
 | | 首页 APIKeys |
 | | 首页 Webhooks |
