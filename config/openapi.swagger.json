@@ -12,7 +12,7 @@
   "info": {
     "description": "wayne 开放 API （以下简称 openapi）是一组便于开发者调试、第三方工具开发和 CI/CD 的开放数据接口。\nopenapi 虽然格式上满足 Restful，但是并不是单一接口只针对特定资源的操作，在大部分时候单一接口会操作一组资源；\n同时，虽然 openapi 下只允许通过 GET 请求访问，但是并不意味着 GET 操作代表着 Restful 中对 GET 的用法定义；\nopenapi 的路径格式：/openapi/v1/gateway/action/:action，:action 代表特定操作，例如： get_vip_info、upgrade_deployment。\n\nopenapi 所操作的 action 必须搭配具有该 action 权限的 APIKey 使用（作为一个命名为 apikey 的 GET 请求参数），\n而对应的 apikey 需要具备 action 对应的权限（例如：action 对应 get_pod_info 的时候，apikey 需要具备 OPENAPI_GET_POD_INFO 权限），\n同时，受限于某些action的使用场景，可能强制要求附加的 APIKey 的使用范围，目前APIKey的适用范围包括三种，App 级别、Namespace 级别 以及 全局级别。",
     "title": "Wayne OpenAPI Document",
-    "version": "1.1.0"
+    "version": "v1.2.0"
   },
   "host": "localhost",
   "basePath": "/openapi/v1/gateway/action",
@@ -43,6 +43,7 @@
           {
             "type": "string",
             "x-go-name": "Cluster",
+            "description": "和升级部署存在差别，不允许同时填写多个 cluster",
             "name": "cluster",
             "in": "query",
             "required": true
@@ -76,8 +77,44 @@
           {
             "type": "string",
             "x-go-name": "LabelSelector",
-            "description": "A label key of k8s pod.",
             "name": "labelSelector",
+            "in": "query",
+            "required": true
+          },
+          {
+            "type": "string",
+            "x-go-name": "Cluster",
+            "name": "cluster",
+            "in": "query",
+            "required": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "$ref": "#/responses/resppodlist"
+          },
+          "401": {
+            "$ref": "#/responses/responseState"
+          },
+          "500": {
+            "$ref": "#/responses/responseState"
+          }
+        }
+      }
+    },
+    "/get_pod_info_from_ip": {
+      "get": {
+        "description": "返回 每个 pod 的 pod IP 和 所有 label 列表。\n需要绑定全局 apikey 使用。该接口的权限控制为只能使用全局 apikey 的原因是查询条件为 IP ，是对所有 app 的 条件过滤。",
+        "tags": [
+          "pod"
+        ],
+        "summary": "用于通过线上 kubernetes Pod IP 反查对应 Pod 信息的接口",
+        "operationId": "PodInfoFromIPParam",
+        "parameters": [
+          {
+            "type": "string",
+            "x-go-name": "IPS",
+            "name": "ips",
             "in": "query",
             "required": true
           },
@@ -165,6 +202,7 @@
           {
             "type": "string",
             "x-go-name": "Cluster",
+            "description": "和升级部署存在差别，不允许同时填写多个 cluster",
             "name": "cluster",
             "in": "query",
             "required": true
@@ -212,6 +250,7 @@
           {
             "type": "string",
             "x-go-name": "Cluster",
+            "description": "和升级部署存在差别，不允许同时填写多个 cluster",
             "name": "cluster",
             "in": "query",
             "required": true
@@ -220,6 +259,7 @@
             "type": "integer",
             "format": "int64",
             "x-go-name": "Replicas",
+            "description": "期望调度到的副本数量，范围：(0,32]",
             "name": "replicas",
             "in": "query",
             "required": true
@@ -267,6 +307,7 @@
           {
             "type": "string",
             "x-go-name": "Cluster",
+            "description": "支持同时填写多个 Cluster，只需要在 cluster 之间使用英文半角的逗号分隔即可",
             "name": "cluster",
             "in": "query",
             "required": true
@@ -281,18 +322,21 @@
           {
             "type": "boolean",
             "x-go-name": "Publish",
+            "description": "该字段为 true 的时候，会自动使用新生成的配置模板上线，否则会只创建对应的模板，并且将模板 ID 返回（用于敏感的需要手动操作的上线环境）",
             "name": "publish",
             "in": "query"
           },
           {
             "type": "string",
             "x-go-name": "Description",
+            "description": "升级的描述",
             "name": "description",
             "in": "query"
           },
           {
             "type": "string",
             "x-go-name": "Images",
+            "description": "该字段为扁平化为字符串的 key-value 字典，填写格式为 容器名1=镜像名1,容器名2=镜像名2 (即:多个容器之间使用英文半角的逗号分隔）",
             "name": "images",
             "in": "query"
           }
