@@ -103,7 +103,7 @@ $ node lang.js sort zh-Hans
 
 | 进行中的模块 | 已完成的模块 |
 | ---------- | ---------- |
-| 后台部署 | 首页部门概览 |
+| 后台状态副本集 | 首页部门概览 |
 | | 首页项目列表 |
 | | 首页 APIKeys |
 | | 首页 Webhooks |
@@ -119,6 +119,7 @@ $ node lang.js sort zh-Hans
 | | 前台成员管理 |
 | | 前台 APIKeys |
 | | 前台 Webhooks |
+| | 后台部署 |
 
 
 #### 特殊说明
