@@ -118,6 +118,30 @@ func (f *File) Read(p []byte) (n int, err error) {
 
 - 局部变量：驼峰式，小写字母开头
 
+### 包引用规范
+
+包引用按照以下三类进行分组：
+1.系统包依赖
+2.外部包依赖
+3.自身包依赖
+
+系统包依赖在最前，外部包依赖居中，自身包依赖放置到最后。
+
+```golang
+import (
+	"encoding/json"
+	"fmt"
+
+	"k8s.io/api/core/v1"
+
+	"github.com/Qihoo360/wayne/src/backend/controllers/base"
+	"github.com/Qihoo360/wayne/src/backend/models"
+)
+
+``` 
+
+> 新版 Goland 已经支持 Go 代码引用自动分组，其他编辑器请查找相应的解决方案。
+
 ### 错误处理
 
 错误处理的原则就是不能丢弃任何有返回 err 的调用，不要采用_丢弃，必须全部处理。接收到错误，要么返回err，要么实在不行就 panic，或者使用 log 记录下来。

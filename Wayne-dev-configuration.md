@@ -141,7 +141,7 @@ $ ldap_connection_timeout = 30
 - ldap_base_dn: The base DN to look up a user, e.g. ou=people,dc=mydomain,dc=com.
 - ldap_filter:The search filter for looking up a user, e.g. (objectClass=person).
 - ldap_uid: The attribute used to match a user during a LDAP search, it could be uid, cn, email or other attributes.
-- ldap_scope: The scope to search for a user, 0-LDAP_SCOPE_BASE, 1-LDAP_SCOPE_ONELEVEL, 2-LDAP_SCOPE_SUBTREE. Default is 2.
+- ldap_scope: The scope to search for a user, 1-LDAP_SCOPE_BASE, 2-LDAP_SCOPE_ONELEVEL, 3-LDAP_SCOPE_SUBTREE. Default is 2.
 - ldap_connection_timeout: max connection timeout second.
 
 ## 数据库热配置

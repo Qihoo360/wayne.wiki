@@ -13,7 +13,9 @@
     - [Wayne 代码规范](Wayne-dev-code-standards)
     - [Wayne PR 提交指南](Wayne-dev-pr-standards)
     - [Wayne 国际化](Wayne-dev-i18n)
-
+- 迁移已有 Kubernetes 资源到 Wayne
+    - [手动迁移](Wayne-manual-migration)
+    - [自动迁移](Wayne-auto-migration)
 - 业务维护者（开发/运维/测试工程师等）使用指南
     - [Namespace(部门)](Wayne-portal-namespace)
     - [App(项目)](Wayne-portal-app)
